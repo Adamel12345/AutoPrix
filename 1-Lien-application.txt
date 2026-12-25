@@ -1,0 +1,22 @@
+AutoPrix - Projet Cloud (Microsoft Azure)
+Anass Lamghafri · Adam El Marnissi · Université Internationale de Rabat
+
+Application en ligne (hébergée sur Azure Container Apps) :
+https://autoprix-web.mangosand-0c30bee6.germanywestcentral.azurecontainerapps.io
+
+Comment tester :
+1. Ouvrir le lien ci-dessus.
+2. Envoyer une des photos du fichier "4-Photos-de-test.zip" (questionnaire facultatif).
+3. Attendre environ 10 à 40 secondes : l'application affiche le juste prix et le verdict
+   (bonne affaire / prix correct / trop cher).
+
+Remarque : le premier chargement peut prendre quelques secondes, car l'architecture est
+serverless (l'application s'arrête quand personne ne l'utilise).
+
+Contenu de l'envoi :
+- 1-Lien-application.txt        : ce fichier
+- 2-Rapport-AutoPrix.pdf        : rapport du projet (liens cliquables vers chaque service Azure)
+- 3-Code-source-AutoPrix.zip    : code source (application web, Azure Function, script de déploiement)
+- 4-Photos-de-test.zip          : 10 photos de test avec les résultats attendus (README.md)
+- 5-Presentation-AutoPrix.html  : présentation animée (ouvrir dans un navigateur ; flèches ← → pour avancer, F pour plein écran)
+- 6-Presentation-AutoPrix.pdf   : même présentation en PDF
